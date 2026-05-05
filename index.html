@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DL91 — Delhi, India</title>
+  <meta name="description" content="DL91 — A Delhi-based music label and creative collective. Redefining sound from the heart of India.">
+  <meta name="theme-color" content="#737373">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ====== Navigation ====== -->
+  <nav class="nav" id="nav">
+    <a href="#hero" aria-label="DL91 Home">
+      <img src="logo.png" alt="DL91" class="nav__logo" id="nav-logo">
+    </a>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#hero" class="nav__link">Home</a></li>
+      <li><a href="#music" class="nav__link">Music</a></li>
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+    <button class="nav__menu-btn" id="nav-menu-btn" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ====== Hero — Scroll-Driven 3D Model Animation ====== -->
+  <section class="hero" id="hero">
+    <div class="hero__sticky">
+      <canvas class="hero__canvas" id="hero-canvas"></canvas>
+      <div class="hero__scroll-hint" id="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Music Section ====== -->
+  <section class="music" id="music">
+    <div class="music__content">
+      <p class="section__label reveal">What We Do</p>
+      <h2 class="section__title reveal reveal-delay-1">Sound From<br>The Streets</h2>
+      <p class="section__subtitle reveal reveal-delay-2">
+        DL91 pushes boundaries — blending raw Delhi energy with global sound design. 
+        From underground beats to the main stage.
+      </p>
+      <div class="music__grid">
+        <div class="music__card reveal reveal-delay-1">
+          <div class="music__card-icon">📻</div>
+          <h3 class="music__card-title">DL91 FM</h3>
+          <p class="music__card-desc">Our flagship radio show featuring curated mixes, unreleased tracks, and conversations with artists pushing the culture forward.</p>
+        </div>
+        <div class="music__card reveal reveal-delay-2">
+          <div class="music__card-icon">🎵</div>
+          <h3 class="music__card-title">Releases</h3>
+          <p class="music__card-desc">Original productions, collaborative projects, and exclusive drops. Every release is a statement — crafted, not manufactured.</p>
+        </div>
+        <div class="music__card reveal reveal-delay-3">
+          <div class="music__card-icon">🎤</div>
+          <h3 class="music__card-title">Live Events</h3>
+          <p class="music__card-desc">From intimate warehouse sessions to festival stages, we create experiences that move people. Delhi's pulse, amplified.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== About Section ====== -->
+  <section class="about" id="about">
+    <div class="about__content">
+      <p class="section__label reveal">The Story</p>
+      <h2 class="section__title reveal reveal-delay-1">Born In Delhi.<br>Built For The World.</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="reveal reveal-delay-2">
+            DL91 is more than a label — it's a movement rooted in Delhi's creative underground. 
+            We started with a vision: to build a bridge between India's raw, unfiltered sonic identity 
+            and the global stage.
+          </p>
+          <p class="reveal reveal-delay-3">
+            Every beat, every visual, every collaboration is intentional. We don't follow trends — 
+            we set the tone. From studio sessions in South Delhi to shows across the country, 
+            DL91 represents the new era of Indian sound.
+          </p>
+        </div>
+        <div class="about__stats">
+          <div class="about__stat reveal reveal-delay-1">
+            <span class="about__stat-number">65K+</span>
+            <span class="about__stat-label">Community</span>
+          </div>
+          <div class="about__stat reveal reveal-delay-2">
+            <span class="about__stat-number">141</span>
+            <span class="about__stat-label">Releases</span>
+          </div>
+          <div class="about__stat reveal reveal-delay-3">
+            <span class="about__stat-number">10+</span>
+            <span class="about__stat-label">Collaborators</span>
+          </div>
+          <div class="about__stat reveal reveal-delay-4">
+            <span class="about__stat-number">Delhi</span>
+            <span class="about__stat-label">Headquarters</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer / Contact ====== -->
+  <footer class="footer" id="contact">
+    <div class="footer__content">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="logo.png" alt="DL91" class="footer__logo">
+          <p class="footer__tagline">
+            Delhi-based music label and creative collective. 
+            Redefining the sound of a generation.
+          </p>
+        </div>
+        <div class="footer__columns">
+          <div class="footer__column">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#music">Music</a></li>
+              <li><a href="#about">About</a></li>
+            </ul>
+          </div>
+          <div class="footer__column">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="mailto:mo@dl91era.com">mo@dl91era.com</a></li>
+              <li><a href="https://www.instagram.com/dl91era/" target="_blank" rel="noopener">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 DL91. All rights reserved.</p>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/dl91era/" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="mailto:mo@dl91era.com" class="footer__social-link" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
